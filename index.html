@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snoopy Letter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="snoopy icon.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="pantalla-intro" class="contenido-carta">
+        <div class="emoji-arriba">𐔌՞ ܸ.ˬ.ܸ՞𐦯</div>
+
+        <img src="snoopy feliz.jpg" alt="snoopy feliz" class="imagen-central">
+
+        <h1>HOLA BONITO ❀</h1>
+
+        <div class="emoji-centro">(.◜◡◝)</div>
+
+        <p class="instruccion">Da click en el boton ⤸</p>
+
+        <button class="boton-tematico" onclick="mostrarPantalla('pantalla-sobre')">
+            Siguiente
+        </button>
+    </div> 
+
+    <div id="pantalla-sobre" class="contenido-carta oculta">
+        <div class="emoji-arriba">⸜(｡˃ ᵕ ˂ )⸝♡</div>
+
+        <img src="snoopy eno.jpg" alt="Sobre con texto 'loveu'" class="imagen-central">
+
+        <p class="pregunta">¿Quiéres abrirlo?</p>
+        <div class="emoji-centro">(˶  >   ₃  < ˶)𖹭</div>
+
+        <div class="botones-sobre">
+            <a href="carta.html" class="boton-tematico boton-abrir">
+                Sí (˶˃ ᵕ ˂˶)
+            </a>
+            <a href="no.html" class="boton-tematico boton-no">
+                No ( ˶•ᴖ•)
+            </a>
+        </div>
+
+    <script>
+        function mostrarPantalla(id) {
+            document.querySelectorAll('.contenido-carta').forEach(div => {
+                div.classList.add('oculta');
+            });
+            document.getElementById(id).classList.remove('oculta');
+        }
+    </script>
+</body>
+</html>

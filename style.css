@@ -1,0 +1,190 @@
+:root {
+    --color-principal: #3a86ff;
+    --color-acento: #2a6bbd;
+    --fuente-amigable: 'Varela Round', sans-serif;
+}
+
+body {
+    font-family: var(--fuente-amigable);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100hv;
+    background-color: #f0f8ff;
+    background-image: url(Snoopy\ Valentines\ Clipart.jpg); /*la d snoopy xikito*/
+    background-repeat: repeat;
+    background-size: 150px;
+    background-attachment: fixed;
+    color: #333;
+    text-align: center;
+}
+
+.contenido-carta {
+    width: 90%;
+    max-width: 450px;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border: 3px solid var(--color-principal);
+    margin: 20px;
+    line-height: 1.5;
+    position: relative;
+    overflow: hidden;
+}
+
+.oculta {
+    display: none;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: var(--color-principal);
+    margin: 10px 0 10px 0;
+}
+
+.emoji-arriba {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: var(--color-principal);
+    margin-bottom: 20px;
+}
+
+.emoji-centro {
+    font-size: 1.5em;
+    color: #555;
+    margin: 10px 0;
+}
+
+.instruccion, .pregunta {
+    font-size: 1.1em;
+    color: #666;
+    margin: 15px 0;
+}
+
+.imagen-central {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    border-radius: 10px;
+    margin: 20px auto;
+    display: block;
+    border: 2px dashed #ccc;
+}
+
+.imagen-pareja {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    border: 2px dashed #ccc;
+}
+
+.boton-tematico {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 10px 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    transition: all 0.2s ease-in-out;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    background-color: var(--color-principal);
+    color: white;
+    box-shadow: 0 4px 0 0 #2a6bbd;
+    text-decoration: none;
+}
+
+.boton-tematico:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 0 #2a6bbd;
+}
+
+.boton-tematico:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 0 #2a6bbd;
+}
+
+.botones-sobre {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.boton-abrir {
+    background-color: var(--color-acento);
+    color: #333;
+    box-shadow: 0 4px 0 0 #2a6bbd;
+}
+
+.boton-abrir:hover {
+    box-shadow: 0 6px 0 0 white;
+}
+
+.boton-abrir:active {
+    box-shadow: 0 2px 0 0 #2a6bbd;
+}
+
+.boton-no {
+    background-color: white;
+    color: #555;
+    border: 2px solid #ccc;
+    box-shadow: none;
+}
+
+.boton-no:hover {
+    background-color: #f0f0f0;
+    transform: none;
+}
+
+.boton-no:active {
+    transform: none;
+}
+
+.mensaje-error {
+    font-style: italic;
+    color: #aaa;
+    margin-top: 20px;
+}
+
+.mensaje-final {
+    text-align: left;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    /*border-left: 5px solid var(--color-principal);*/
+    margin-bottom: 30px;
+}
+
+.boton-final {
+    background-color: var(--color-principal);
+}
+
+@media (max-width: 600px) {
+    .contenido-carta {
+        max-width: 95%;
+        padding: 20px;
+    }
+    h1 {
+        font-size: 2em;
+    }
+    .boton-tematico {
+        font-size: 1em;
+        padding: 10px 20px;
+    }
+    .botones-sobre {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
